@@ -1,7 +1,7 @@
 ```
 object Host "raumklima" {
     import "generic-host"
-    address = "raumklima.mz.edelbluth.net"
+    address = "raumklima"
 
     vars.rs500["Kanal 1"] = {
         channel = 1
